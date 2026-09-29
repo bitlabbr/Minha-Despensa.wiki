@@ -54,4 +54,3 @@ Navegue pelos tópicos usando o menu lateral ou pelos atalhos abaixo:
 | **Datas & Tempo** | kotlinx.datetime |
 | **Scanner de Código** | CameraX + Google ML Kit Barcode Scanning |
 | **Testes Automatizados** | 279 testes unitários (Turbine, In-Memory SQLite, Fake Repositories) |
-
